@@ -1,4 +1,4 @@
-# 慢讀筆記
+# Divine Intelligence
 
 網址：https://georgeyeh7.github.io
 
