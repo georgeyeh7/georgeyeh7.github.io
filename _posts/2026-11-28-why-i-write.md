@@ -1,12 +1,12 @@
 ---
 layout: note
-title: 不只是滑過去：一個普通讀者的深度筆記
-subtitle: 為什麼一個普通人，要每天寫知識筆記
+title: Begin
+subtitle: 創世紀
 date: 2026-11-28
 category: 開站
 tags: [開站, 關於這裡, 深度閱讀]
 cover: /assets/covers/why-i-write.svg
-description: 我不是專家，只是一個喜歡知識的普通人。這裡是一個可以慢下來、想得更深的地方。
+description: 一個喜歡知識的普通人
 ---
 
 > 知識不會因為被看過就屬於你，而是在被理解、被用上的時候，才真正改變一個人。
