@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="note wrap narrow">
+  <a class="back" href="{{ '/' | relative_url }}">← 返回全部筆記</a>
+  <div class="meta">
+    {% if page.category %}<span class="pill accent">{{ page.category }}</span>{% endif %}
+    <time>{{ page.date | date: '%Y-%m-%d' }}</time>
+  </div>
+  <h1>{{ page.title }}</h1>
+  {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+  {% if page.tags %}
+  <div class="tags">{% for t in page.tags %}<span class="pill">#{{ t }}</span>{% endfor %}</div>
+  {% endif %}
+  {% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.title }}">{% endif %}
+  <div class="content">
+    {{ content }}
+  </div>
+  <a class="back bottom" href="{{ '/' | relative_url }}">← 返回全部筆記</a>
+</article>

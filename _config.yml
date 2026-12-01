@@ -1,0 +1,14 @@
+title: 慢讀筆記
+description: 一個普通讀者的深度知識筆記：不只是滑過去，而是讀懂、想深、用得上。
+author: George Yeh
+url: https://georgeyeh7.github.io
+baseurl: ""
+lang: zh-Hant
+timezone: Asia/Taipei
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /notes/:title/
+exclude:
+  - README.md

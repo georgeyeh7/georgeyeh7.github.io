@@ -1,0 +1,82 @@
+:root {
+  --bg: #faf8f4;
+  --paper: #ffffff;
+  --ink: #23211e;
+  --muted: #6f6a62;
+  --line: #e7e2d8;
+  --accent: #2f5d50;
+  --accent-soft: #e6efeb;
+  --quote: #f3efe6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171614; --paper: #201f1c; --ink: #ece8e1; --muted: #a39d93;
+    --line: #34312c; --accent: #8cc4b2; --accent-soft: #24332e; --quote: #26241f;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 17px; line-height: 1.85;
+}
+a { color: var(--accent); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 720px; }
+
+.site-header { border-bottom: 1px solid var(--line); background: var(--paper); }
+.site-header .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+.brand { font-family: "Noto Serif TC", serif; font-weight: 700; font-size: 20px; color: var(--ink); text-decoration: none; }
+.site-header nav a { color: var(--muted); text-decoration: none; font-size: 15px; }
+
+.hero { padding: 56px 20px 24px; }
+.hero h1 { font-family: "Noto Serif TC", serif; font-size: clamp(30px, 5vw, 44px); margin: 0 0 8px; }
+.hero p { color: var(--muted); margin: 0; }
+.hero .count { margin-top: 8px; font-size: 14px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 24px; }
+.pill {
+  display: inline-block; border: 1px solid var(--line); background: var(--paper); color: var(--muted);
+  border-radius: 999px; padding: 2px 12px; font-size: 13px; line-height: 1.8; font-family: inherit;
+}
+button.pill { cursor: pointer; }
+.pill.accent, button.pill.active { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; padding-bottom: 60px; }
+.card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  text-decoration: none; color: var(--ink); transition: transform .15s ease, box-shadow .15s ease;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,0,0,.08); }
+.card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.card-body { padding: 16px 18px 20px; }
+.card h2 { font-family: "Noto Serif TC", serif; font-size: 20px; line-height: 1.45; margin: 8px 0 6px; }
+.card p { color: var(--muted); font-size: 15px; margin: 0; line-height: 1.7; }
+.meta { display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: 13px; }
+
+.note { padding: 28px 20px 60px; }
+.back { display: inline-block; color: var(--muted); text-decoration: none; font-size: 14px; margin-bottom: 20px; }
+.back.bottom { margin-top: 40px; }
+.note h1 { font-family: "Noto Serif TC", serif; font-size: clamp(28px, 5vw, 38px); line-height: 1.35; margin: 12px 0 6px; }
+.subtitle { color: var(--muted); font-size: 18px; margin: 0 0 12px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.cover { width: 100%; border-radius: 14px; margin: 8px 0 28px; display: block; }
+
+.content h2 {
+  font-family: "Noto Serif TC", serif; font-size: 24px; margin: 44px 0 12px;
+  padding-left: 12px; border-left: 4px solid var(--accent);
+}
+.content h3 { font-size: 19px; margin: 28px 0 8px; }
+.content blockquote {
+  margin: 24px 0; padding: 16px 20px; background: var(--quote); border-radius: 10px;
+  font-family: "Noto Serif TC", serif; font-size: 19px; border-left: 4px solid var(--accent);
+}
+.content blockquote p { margin: 0; }
+.content img { max-width: 100%; border-radius: 10px; }
+.content table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 16px 0; display: block; overflow-x: auto; }
+.content th, .content td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+.content strong { color: var(--accent); }
+.content li { margin: 4px 0; }
+
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 24px 0 40px; }
