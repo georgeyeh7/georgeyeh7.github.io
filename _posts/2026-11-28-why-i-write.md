@@ -5,7 +5,7 @@ subtitle: 創世紀
 date: 2026-11-28
 category: 開站
 tags: [開站, 關於這裡, 深度閱讀]
-cover: /assets/covers/why-i-write.svg
+cover: /assets/covers/divine-intelligence-reading-light.png
 description: 一個喜歡知識的普通人
 ---
 
