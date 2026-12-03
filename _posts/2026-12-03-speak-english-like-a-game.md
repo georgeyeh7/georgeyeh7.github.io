@@ -11,6 +11,8 @@ description: 英文說得好不好，跟程度關係不大，跟心態關係很�
 
 > 英文不是一門需要精通的藝術，而是一個拿來達成結果的工具，而且這個工具屬於你。
 
+<p style="font-size:14px;color:var(--muted)">📌 本文是觀看 Marianna Pascal 在 TEDxPenangRoad 的演講後整理的<strong>個人學習筆記</strong>，以自己的話重新組織，不收錄逐字稿。演講內容版權屬講者 Marianna Pascal 與 TEDx 所有，完整內容請看<a href="https://www.youtube.com/watch?v=mwpdffpixBY">原影片</a>。若有理解錯誤，以原演講為準。</p>
+
 ## 核心摘要
 
 Marianna Pascal 在東南亞教英文二十年，發現一個意外的事實：一個人用英文溝通得好不好，**跟英文程度關係很小，跟對英文的態度關係很大**。很多人說英文像「彈鋼琴」，滿腦子只想著不要出錯、怕被評分；溝通得好的人則像「打電玩」，完全專注在對方和想達成的結果上，不在意自己的錯誤。全世界 96% 的英文對話都有非母語者參與，英文早就不是母語人士的專利，而是大家的工具。她給的唯一建議是：**說話時別專注在自己身上，專注在對方和你想要的結果。**
@@ -104,82 +106,19 @@ Marianna Pascal 在東南亞教英文二十年，發現一個意外的事實：�
 - 講者：Marianna Pascal（在馬來西亞從事英語溝通培訓約 20 年）
 - 活動：TEDxPenangRoad
 - 長度：約 15 分鐘
-- 字幕來源：YouTube 英文字幕，由 Claude 翻譯為繁體中文
+- 整理方式：參考 YouTube 字幕，用自己的話改寫成學習筆記；未收錄逐字稿。
 
-## 逐字稿（中文翻譯）
+## 章節導覽
 
-<details>
-<summary>展開逐字稿（點時間可跳到影片該處）</summary>
+點時間可直接跳到影片該處：
 
-<h3>第 1 章：意外的真相</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=0s">0:00</a> 過去 20 年來，我一直在幫助馬來西亞人和其他東南亞人把英文說得更好。透過訓練成千上萬的東南亞人，我發現了一個非常令人意外的真相：</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=15s">0:15</a> 一個人用英文溝通得好不好，其實跟他的英文程度關係很小，跟他對英文的態度關係很大。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=32s">0:32</a> 有些人英文程度非常、非常低，卻能溝通得非常好。我記得其中一位學員叫 Faisal，他是工廠主管，英文程度非常低，但他可以冷靜、清楚地坐著聽任何人說話，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=47s">0:47</a> 然後回應，用很低的英文程度，把自己的想法表達得非常漂亮。所以今天我想跟大家分享：</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=62s">1:02</a> 第一，像 Faisal 這樣的人有什麼不同？他們是怎麼做到的？第二，為什麼這件事不只對你重要，對你的孩子、你的社群和馬來西亞的未來也很重要？第三，如果你想像 Faisal 一樣冷靜、清楚、有自信地說話，今天就可以開始做的一件事是什麼？</p>
-
-<h3>第 2 章：鋼琴的比喻</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=79s">1:19</a> 首先，到底有什麼不同？為了回答這個問題，我要帶大家回到大約 10 年前。當時我在做員工培訓，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=97s">1:37</a> 我女兒那時在上鋼琴課。我開始注意到，我女兒對彈鋼琴的想法和態度，跟很多馬來西亞人對英文的想法和態度，有兩個非常相似的地方。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=119s">1:59</a> 先說，我女兒非常討厭鋼琴。討厭上課，討厭練習。這就是我女兒練琴的樣子，這已經是她最好的狀態了，是真的。她非常害怕去上鋼琴課，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=135s">2:15</a> 因為對她來說，上鋼琴課充滿恐懼，一切都在於「不要搞砸」。就像很多學鋼琴的學生一樣，對我女兒和她的老師來說，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=151s">2:31</a> 她鋼琴學得成不成功，是用犯了多少錯來衡量的。同時我注意到，很多馬來西亞人走進英文對話時，也帶著同樣的恐懼，覺得自己會被犯錯的數量評判，看自己會不會搞砸。</p>
-
-<h3>第 3 章：觀點的轉換</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=174s">2:54</a> 我注意到的第二個相似之處，跟自我形象有關。我女兒知道好的鋼琴聽起來是什麼樣子，因為我們都聽過。她也知道自己的程度在哪，知道要練多久才能彈成那樣。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=190s">3:10</a> 而我發現很多馬來西亞人心中，也有一個「好的、標準的英文」應該聽起來怎樣的想像。我看到很多人在點頭。他們知道自己的英文聽起來怎樣，也知道離那個標準還有多遠，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=205s">3:25</a> 然後就像我女兒一樣，覺得自己是很爛的鋼琴手、很爛的英文使用者：「我英文不太好，抱歉，我不行。」我看得出這些相似之處，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=223s">3:43</a> 但還是想不通，像 Faisal 這樣能流暢、冷靜、有自信說話的人，到底哪裡不一樣？直到有一天，我很偶然地找到了答案。</p>
-
-<h3>第 4 章：電玩與自信</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=238s">3:58</a> 那天我的電腦壞了，只好去網咖。那是我第一次去，我發現網咖真是很噁心的地方，又髒又臭，擠滿了男生，全都在玩吵鬧又暴力的遊戲。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=254s">4:14</a> 但我不得不去。我坐下來後，開始對我旁邊這個人非常、非常感興趣。他在玩的遊戲，基本上就是一直射擊別人直到他們死掉，就這樣。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=278s">4:38</a> 我注意到這個人玩得不太好，其實是很爛，我看到他一直開槍，但沒什麼人死掉。但真正讓我感興趣的是，在這個爛玩家背後，站著三個朋友在看他玩。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=304s">5:04</a> 我注意到，即使他玩得很爛，即使朋友在旁邊看，他也沒有尷尬，沒有被評判的感覺，沒有害羞。正好相反，他全神貫注在敵人身上，臉上帶著笑容，腦中只想著要打倒這些敵人。</p>
-
-<h3>第 5 章：有效的溝通</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=319s">5:19</a> 我看著他，突然明白了：就是這個！這就是像 Faisal 這樣的人說英文時的態度。就像這個玩家一樣，Faisal 進入英文對話時不覺得被評判，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=345s">5:45</a> 他完全專注在說話的對象，和他想得到的結果上。他沒有自我意識，也不去想自己的錯誤。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=353s">5:53</a> 我想分享一個真實的例子，描繪「像彈鋼琴一樣說英文」和「像打電玩一樣說英文」的兩種人。這是不久前發生在我身上的真事。我在藥局，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=375s">6:15</a> 醫生說我應該吃 Omega 魚油。我走到貨架前，有一大堆 Omega，有高 DHA 的，有高 EPA 的，我不知道該買哪一種。剛好業務代表在場，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=392s">6:32</a> 她是一位穿著得體、很專業的女士。我走向她時，看到她的表情，那種我非常熟悉的表情：眼睛睜大，有點慌張，「天啊，我得跟母語人士說話，她會評判我、注意我的錯誤」。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=408s">6:48</a> 我走過去說明我的狀況：我該買哪一種 Omega？她開始跟我解釋 DHA 和 EPA 的一切，你能想像的都講了。她講得非常快，一直繞圈子，講完後，我完全不知道該買什麼。</p>
-
-<h3>第 6 章：藥局的例子</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=433s">7:13</a> 所以我轉向櫃檯後面的女生。我之前聽過她說話，她的英文程度很低。但我走向她時，她一點都不害怕，只是看著我，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=447s">7:27</a> 你知道那種眼神：「好啦，所以呢？」（我在馬來西亞待很久了。）我過去說明問題，EPA、DHA。她看著我說：「OK，呃，EPA 顧心臟，DHA 顧大腦。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=474s">7:54</a> 你心臟好不好？」我說：「嗯，我覺得我心臟還不錯。」她說：「那你大腦好不好？」我說：「不，我的大腦沒有以前那麼好了。」她看著我說：「OK，Omega DHA，可以解決問題。」</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=498s">8:18</a> 所以我們有兩種不同的溝通者：一個程度很高，卻完全專注在自己和「說對」，所以非常沒效率；</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=515s">8:35</a> 另一個程度很低，卻完全專注在說話的對象和得到結果，所以很有效。差別就在這裡。</p>
-
-<h3>第 7 章：英文是全球的工具</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=523s">8:43</a> 那為什麼這個差別這麼重要？不只對你、對你的孩子，也對馬來西亞和類似國家的未來。要回答這個問題，我們先看看今天全世界到底是誰在說英文。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=538s">8:58</a> 如果我們看此刻地球上所有正在進行的英文對話，會發現每有一個像我這樣的母語人士，就有五個非母語人士。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=561s">9:21</a> 如果我們聽此刻地球上的每一段英文對話，會發現其中 96% 有非母語人士參與，只有 4% 是母語人士對母語人士。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=578s">9:38</a> 這已經不再是我的語言了，這個語言屬於你們。它不是一門需要精通的藝術，只是一個用來達成結果的工具。</p>
-
-<h3>第 8 章：烤肉的比喻</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=592s">9:52</a> 我想給大家一個真實的例子，看看今天世界上真實的英文是什麼樣子。這又是一個真實故事。不久前我參加一場烤肉會，是來自世界各地工程師的烤肉會。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=609s">10:09</a> 他們在烤熱狗，有些是一般熱狗，有些是中間包起司的起司熱狗。一位法國工程師在烤熱狗，他轉向一位韓國工程師說：「你要熱狗嗎？」韓國人說：「好，麻煩了。」</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=631s">10:31</a> 法國人說：「你要起司嗎？」韓國人看了看桌上說：「呃，我……沒看到起司。」法國人說：「熱狗是包含起司。」韓國人聽不懂。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=647s">10:47</a> 法國工程師再試一次：「熱狗是……用起司做的。」韓國人還是聽不懂。他又試：「熱狗是來自……不對，起司是來自熱狗。」</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=670s">11:10</a> 韓國人還是不懂。這時一位一直在旁邊聽的日本工程師轉向韓國人，換個簡單的說法解釋，韓國人就懂了。大家都懂了。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=686s">11:26</a> 這就是今天的英文：一個拿來玩、拿來得到結果的工具，就像電玩一樣。</p>
-
-<h3>第 9 章：重新思考英文教育</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=695s">11:35</a> 但挑戰在於，我們知道世界各地的學校，並不是把英文當成可以玩的工具來教，而仍然當成一門需要精通的藝術。學生被評分的標準，更多是「正確」而不是「清楚」。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=720s">12:00</a> 有些人可能記得學校的閱讀測驗：讀一段文章，回答問題，證明你看懂了。你可能遇過這種事：明明證明自己看懂了，卻被打了一個大叉，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=745s">12:25</a> 只因為一個小小的文法錯誤，像這位學生。他明明看懂了第四段，卻被判錯，因為 environment 少寫了一個 n。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=762s">12:42</a> 但在真實世界，重要的是：你看懂那封 email 了嗎？你聽懂客戶了嗎？這樣你才能採取行動。</p>
-
-<h3>第 10 章：專注在結果</h3>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=772s">12:52</a> 我一再看到的問題是，人們把在學校養成的英文態度，帶進成年生活和工作裡。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=787s">13:07</a> 如果你在壓力情境下對話，既想給對方一個結果，又想說得正確，大腦就得一心二用，但它做不到。我看到的是大腦直接當機。你可能認得大腦當機的三個症狀：</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=810s">13:30</a> 第一，你的聽力消失。有人在跟你說話，你卻忙著想要怎麼正確回應和表達，根本沒聽到對方說了什麼。我看到很多觀眾在點頭。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=826s">13:46</a> 第二，你的口說消失。腦袋好像關機了，你明明會的單字就這樣不見了，話說不出口。第三，你的自信消失。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=841s">14:01</a> 最糟的是，你可能只是因為無法清楚表達而顯得沒自信，但對方可能會把這誤解成你對自己做好工作、做出表現的能力缺乏信心。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=856s">14:16</a> 所以，如果你想像 Faisal 一樣，帶著那份自信說英文，你可以做的一件事就是：說話時，不要專注在自己身上，專注在對方和你想達成的結果。</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=878s">14:38</a> 想像下一代的馬來西亞人，不論英文程度如何，都擁有 Faisal 那樣美好的溝通自信。因為讓我們記住：今天的英文不是一門需要精通的藝術，</p>
-<p><a href="https://www.youtube.com/watch?v=mwpdffpixBY&t=894s">14:54</a> 它只是一個用來達成結果的工具，而且這個工具屬於你。謝謝大家。</p>
-
-</details>
+- [0:00](https://www.youtube.com/watch?v=mwpdffpixBY&t=0s) 意外的真相
+- [1:19](https://www.youtube.com/watch?v=mwpdffpixBY&t=79s) 鋼琴的比喻
+- [2:54](https://www.youtube.com/watch?v=mwpdffpixBY&t=174s) 觀點的轉換
+- [3:58](https://www.youtube.com/watch?v=mwpdffpixBY&t=238s) 電玩與自信
+- [5:19](https://www.youtube.com/watch?v=mwpdffpixBY&t=319s) 有效的溝通
+- [7:13](https://www.youtube.com/watch?v=mwpdffpixBY&t=433s) 藥局的例子
+- [8:43](https://www.youtube.com/watch?v=mwpdffpixBY&t=523s) 英文是全球的工具
+- [9:52](https://www.youtube.com/watch?v=mwpdffpixBY&t=592s) 烤肉的比喻
+- [11:35](https://www.youtube.com/watch?v=mwpdffpixBY&t=695s) 重新思考英文教育
+- [12:52](https://www.youtube.com/watch?v=mwpdffpixBY&t=772s) 專注在結果

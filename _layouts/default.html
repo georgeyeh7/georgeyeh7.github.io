@@ -24,7 +24,10 @@
     {{ content }}
   </main>
   <footer class="site-footer">
-    <div class="wrap">© {{ 'now' | date: '%Y' }} {{ site.author }} · {{ site.description }}</div>
+    <div class="wrap">
+      <p style="margin:0 0 8px">本站為個人非商業的學習筆記，內容以自己的話整理，原始影片、演講與課程的版權均屬原作者所有，每篇皆附原始連結，歡迎大家支持原作者。若您是權利人，認為內容有任何不妥，請<a href="https://github.com/georgeyeh7/georgeyeh7.github.io/issues">由此留言告知</a>，我會盡快修改或移除。</p>
+      © {{ 'now' | date: '%Y' }} {{ site.author }} · {{ site.description }}
+    </div>
   </footer>
 </body>
 </html>
