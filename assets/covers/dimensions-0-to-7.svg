@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5d50"/><stop offset="1" stop-color="#1c3a32"/></linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.4" r="0.45"><stop offset="0" stop-color="#f4d58d" stop-opacity="0.5"/><stop offset="1" stop-color="#f4d58d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="#faf8f4" stroke-linecap="round" stroke-width="3">
+    <path d="M0 700 C 320 650, 560 760, 860 700 S 1360 630, 1600 690" stroke-opacity="0.2"/>
+    <path d="M0 760 C 340 720, 600 820, 900 760 S 1380 700, 1600 760" stroke-opacity="0.3"/>
+    <path d="M0 820 C 360 790, 640 880, 940 820 S 1400 770, 1600 830" stroke-opacity="0.45"/>
+  </g>
+  <g transform="translate(1160 380)" stroke="#faf8f4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle r="200" fill="#f4d58d" fill-opacity="0.10" stroke="none"/>
+    <!-- 0D point -->
+    <circle cx="-150" cy="110" r="9" fill="#f4d58d" stroke="none"/>
+    <!-- 1D line -->
+    <line x1="-120" y1="110" x2="-60" y2="50" stroke-width="5" stroke-opacity="0.7"/>
+    <!-- 2D square -->
+    <rect x="-40" y="-10" width="70" height="70" stroke-width="5" stroke-opacity="0.8"/>
+    <!-- 3D cube -->
+    <g stroke-width="5">
+      <rect x="40" y="-100" width="80" height="80"/>
+      <rect x="70" y="-130" width="80" height="80" stroke-opacity="0.6"/>
+      <line x1="40" y1="-100" x2="70" y2="-130"/><line x1="120" y1="-100" x2="150" y2="-130"/>
+      <line x1="40" y1="-20" x2="70" y2="-50"/><line x1="120" y1="-20" x2="150" y2="-50"/>
+    </g>
+    <!-- branching beyond -->
+    <g stroke="#e07a3f" stroke-width="4">
+      <path d="M150 -130 L180 -175 M180 -175 L170 -205 M180 -175 L205 -195"/>
+    </g>
+  </g>
+  <text x="120" y="330" fill="#faf8f4" font-family="'Noto Serif TC','PingFang TC',serif" font-size="96" font-weight="700">從 0 維到 7 維</text>
+  <text x="124" y="420" fill="#faf8f4" fill-opacity="0.78" font-family="'Noto Sans TC','PingFang TC',sans-serif" font-size="40">一場用身體越獄的思想實驗</text>
+  <rect x="124" y="460" width="90" height="6" rx="3" fill="#f4d58d"/>
+</svg>
